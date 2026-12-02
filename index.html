@@ -1,13 +1,14 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Chen Xu is a composer and sound designer working across theatre, film and audio production. Explore selected work and practice-based research.">
+  <meta name="description" content="徐辰的个人主页，介绍影视与戏剧配乐、舞台声音设计及跨风格音乐创作研究。">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Chen Xu | Composer &amp; Sound Designer">
-  <meta property="og:description" content="Selected work in composition, sound design and audio production, with practice-based research in sound.">
-  <title>Chen Xu | Composer &amp; Sound Designer</title>
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="徐辰｜作曲与声音设计">
+  <meta property="og:description" content="徐辰的代表作品与研究，涵盖纪录片配乐、戏剧声音设计和跨风格音乐创作。">
+  <title>徐辰｜作曲与声音设计</title>
   <style>
     :root {
       color-scheme: light;
@@ -16,8 +17,8 @@
       --muted: #515b53;
       --line: #cccbbd;
       --accent: #7d492d;
-      --serif: Georgia, "Times New Roman", serif;
-      --sans: system-ui, -apple-system, "Segoe UI", sans-serif;
+      --serif: "Songti SC", "Noto Serif CJK SC", SimSun, Georgia, serif;
+      --sans: system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
     }
 
     *, *::before, *::after { box-sizing: border-box; }
@@ -28,7 +29,7 @@
       margin: 0;
       background: var(--paper);
       color: var(--ink);
-      font: 1rem/1.65 var(--sans);
+      font: 1rem/1.75 var(--sans);
     }
 
     h1, h2, h3, p { margin: 0; }
@@ -99,16 +100,17 @@
     }
 
     .hero h1 {
-      font: clamp(3.7rem, 9.5vw, 7.6rem)/.95 var(--serif);
-      letter-spacing: -.07em;
+      font: clamp(3.7rem, 9.5vw, 7.6rem)/1.08 var(--serif);
+      letter-spacing: .025em;
     }
 
     .hero h1 span {
       display: inline-block;
-      font: .21em/1.25 var(--sans);
-      letter-spacing: .06em;
-      margin-left: .25em;
+      font: .22em/1.25 var(--sans);
+      letter-spacing: .065em;
+      margin-inline-start: .25em;
       vertical-align: .13em;
+      white-space: nowrap;
     }
 
     .role {
@@ -152,8 +154,8 @@
     }
 
     .section h2 {
-      font: clamp(1.8rem, 3.5vw, 2.7rem)/1.1 var(--serif);
-      letter-spacing: -.035em;
+      font: clamp(1.8rem, 3.5vw, 2.7rem)/1.2 var(--serif);
+      letter-spacing: .015em;
     }
 
     .projects {
@@ -177,7 +179,7 @@
     }
 
     .project h3, .research-title {
-      font: clamp(1.3rem, 2.5vw, 1.65rem)/1.25 var(--serif);
+      font: clamp(1.3rem, 2.5vw, 1.65rem)/1.4 var(--serif);
     }
 
     .project-meta {
@@ -189,6 +191,12 @@
     .project-description, .copy p { color: var(--muted); }
 
     .project-description, .copy > * + * { margin-top: .45rem; }
+
+    .project-link {
+      margin-top: .45rem;
+      color: var(--accent);
+      font-size: .9rem;
+    }
 
     .copy { max-width: 43rem; }
 
@@ -207,82 +215,83 @@
   </style>
 </head>
 <body id="top">
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main">跳至正文</a>
 
   <header class="site-header wrap">
-    <a class="brand" href="#top">Chen Xu</a>
-    <nav aria-label="Main navigation">
-      <a href="#work">Work</a>
-      <a href="#research">Research</a>
-      <a href="#about">About</a>
+    <a class="brand" href="#top">徐辰</a>
+    <nav aria-label="主导航">
+      <a href="#work">作品</a>
+      <a href="#research">研究</a>
+      <a href="#about">关于我</a>
     </nav>
   </header>
 
   <main id="main" class="wrap" tabindex="-1">
     <section class="hero" aria-labelledby="name">
       <div>
-        <h1 id="name">Chen Xu <span lang="zh-Hans">徐辰</span></h1>
-        <p class="role">Composer and sound designer</p>
-        <p class="intro">I make music and sound for film, theatre and advertising. I draw on recording and mixing to shape how music sits against images, voices and movement.</p>
+        <h1 id="name">徐辰 <span lang="en">Chen Xu</span></h1>
+        <p class="role">作曲与声音设计</p>
+        <p class="intro">我从事影视与戏剧配乐、舞台声音设计和音频制作。我关注声音的音色、动态与空间，以及它们如何影响观众对画面、对白和动作的感受。</p>
       </div>
       <div class="hero-art" aria-hidden="true"></div>
     </section>
 
     <section class="section" id="work" aria-labelledby="work-heading">
-      <h2 id="work-heading">Selected work</h2>
+      <h2 id="work-heading">代表作品</h2>
       <ul class="projects" role="list">
         <li class="project">
           <div class="project-heading">
-            <h3>Hamlet</h3>
-            <p class="project-meta">Theatre · 2019</p>
+            <h3>“长征计划”纪录片</h3>
+            <p class="project-meta">纪录片 · 2026</p>
           </div>
-          <p class="project-description">Handled stage music, sound design and live sound operation for the Shanghai Theatre Academy production. I remade the music for the play-within-a-play, staged as a wordless puppet scene.</p>
+          <p class="project-description">担任<strong>作曲与编曲</strong>。影片为中国美术学院跨媒体艺术学院当代艺术与社会思想研究所（ICAST）当代艺术策展项目的相关作品。</p>
+          <p class="project-link"><a href="http://longmarchproject.com/zh/about/">长征计划项目介绍</a></p>
         </li>
         <li class="project">
           <div class="project-heading">
-            <h3>Long March Project documentary</h3>
-            <p class="project-meta">Documentary · 2026</p>
+            <h3>《哈姆雷特》</h3>
+            <p class="project-meta">话剧 · 2019</p>
           </div>
-          <p class="project-description">Composed music for a documentary associated with a curatorial project at the China Academy of Art.</p>
+          <p class="project-description">负责上海戏剧学院演出版本的全剧配乐、音效设计与执行，并为以默偶戏呈现的“戏中戏”段落重新制作音乐。</p>
         </li>
         <li class="project">
           <div class="project-heading">
-            <h3>INS campaign</h3>
-            <p class="project-meta">Advertising · 2024</p>
+            <h3>INS 新乐园广告</h3>
+            <p class="project-meta">广告 · 2024</p>
           </div>
-          <p class="project-description">Scored, arranged and mixed music for an INS commercial.</p>
+          <p class="project-description">负责广告配乐、编曲及混音制作。</p>
         </li>
         <li class="project">
           <div class="project-heading">
-            <h3>King Lear</h3>
-            <p class="project-meta">Theatre · 2026</p>
+            <h3>《李尔王》</h3>
+            <p class="project-meta">话剧 · 2026</p>
           </div>
-          <p class="project-description">Music consultant for the stage production directed by Fang Wen.</p>
+          <p class="project-description">担任方文执导版本的音乐顾问。</p>
         </li>
       </ul>
     </section>
 
     <section class="section" id="research" aria-labelledby="research-heading">
-      <h2 id="research-heading">Research</h2>
+      <h2 id="research-heading">创作研究</h2>
       <div class="copy">
-        <h3 class="research-title">Sound integration across musical styles</h3>
-        <p>My practice-based research at Goldsmiths, University of London, examines how choices about spectral balance, dynamics and spatial placement carry across electronic music, Chinese instrumental music and music for advertising.</p>
-        <p>I compare production decisions across pieces and ask how to preserve the character of an instrument while making room for other sounds in the mix.</p>
+        <h3 class="research-title">跨风格音乐创作中的声音整合</h3>
+        <p>我以电子音乐、中国传统器乐与商业配乐为对象，比较作品中的录音和混音决策，研究频谱分配、动态控制和空间设计如何服务不同的创作目标。</p>
+        <p>当传统器乐与电子音色共同出现时，我尝试减少对传统音色的处理，并调整电子音色占用的频段，让两者在混音中融合，同时保留传统器乐的音色辨识度。</p>
       </div>
     </section>
 
     <section class="section" id="about" aria-labelledby="about-heading">
-      <h2 id="about-heading">About</h2>
+      <h2 id="about-heading">关于我</h2>
       <div class="copy">
-        <p>I trained in composition and compositional theory at Shanghai Theatre Academy and have undertaken postgraduate study in Creative Practice at Goldsmiths, University of London.</p>
-        <p>At Sound Pro Studio in Shanghai, I worked in recording, mixing and music editing for television music programmes.</p>
+        <p>我本科就读于上海戏剧学院，学习作曲与作曲技术理论，之后在伦敦大学金史密斯学院修读 <span lang="en">MMus Creative Practice</span>，方向为电影、广告与游戏音乐制作。</p>
+        <p>我曾在 Sound Pro Studio 从事电视音乐节目的录音、混音与音乐编辑，参与《我们的歌》《爱乐之都》等节目以及超过 100 首歌曲的制作。</p>
       </div>
     </section>
   </main>
 
   <footer class="site-footer wrap">
-    <p>Chen Xu · <span lang="zh-Hans">徐辰</span></p>
-    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    <p>徐辰 · <span lang="en">Chen Xu</span></p>
+    <a href="#top">回到页首 <span aria-hidden="true">↑</span></a>
   </footer>
 </body>
 </html>
